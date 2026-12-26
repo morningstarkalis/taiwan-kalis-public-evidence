@@ -16,6 +16,8 @@
 - [三組 Before / After 示範](docs/MORNINGSTAR-THREE-BEFORE-AFTER-EXAMPLES.md)
 - [Google AI Studio Web UI 試跑紀錄](docs/research/MorningStar-Skill-Free-Edition-RC1-Google-AI-Studio-Web-UI-Trial.md)
 - [RC1 API pre-flight 失敗診斷紀錄](docs/research/MorningStar-Skill-Free-Edition-RC1-API-Preflight-Failure-Proxy-Diagnostic.md)
+- [RC1 單頁分析產品與技術紀錄](docs/technical/MorningStar-RC1-Single-Page-Analysis.md)
+- [RC1 單頁分析發布紀錄](docs/releases/2026-12-02-single-page-analysis.md)
 - [Google Play Books 出版狀態核對紀錄](docs/BOOK-PUBLICATION-STATUS.md)
 - [媒體資料包（歷史快照）](press/README.md)
 - [歷史免費 Skill v3.1.0](skills/morningstar-skill-v3.1.0/README.md) · [SKILL.md](skills/morningstar-skill-v3.1.0/SKILL.md)（保留該版本 CC BY 4.0 與權利範圍；不代表其他版本也適用）
